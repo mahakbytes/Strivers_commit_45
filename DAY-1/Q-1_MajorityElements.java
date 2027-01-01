@@ -20,3 +20,26 @@ MAJORITY ELEMENTS
         } return -1;
     }
 }
+
+//BOYER MOORE VOTING ALGORITHM
+class Solution {
+    public int majorityElement(int[] nums) {
+         int n=nums.length;
+         int count=0;
+         int i=0;
+         for(int num:nums){
+            if(count==0){
+                i=num;
+            }
+         if(num==i){
+            count++;
+         }
+         else{
+            count--;
+         }
+
+         }   
+         return i;
+    }
+
+  }
