@@ -20,3 +20,35 @@ class Solution {
         }
     }
 }
+//COUNTER APPROACH
+class Solution {
+    public void sortZeroOneTwo(int[] nums) {
+     int nozero=0;
+     int noone=0;
+     int notwo=0;
+     for(int value:nums){
+        if(value==0){
+            nozero++;
+        }
+        else if(value==1){
+            noone++;
+        }
+        else{
+            notwo++;
+        }
+     }
+     int index=0;
+     for(int i=0;i<nozero;i++){
+        nums[index]=0;
+        index++;
+     }
+     for(int i=0;i<noone;i++){
+        nums[index]=1;
+        index++;
+     }
+     for(int i=0;i<notwo;i++){
+        nums[index]=2;
+        index++;
+     }
+    }
+}
